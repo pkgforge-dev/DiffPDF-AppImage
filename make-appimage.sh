@@ -11,7 +11,7 @@ export UPINFO="gh-releases-zsync|${GITHUB_REPOSITORY%/*}|${GITHUB_REPOSITORY#*/}
 export ICON=/usr/share/icons/hicolor/64x64/apps/diffpdf.png
 export DESKTOP=/usr/share/applications/eu.qtrac.diffpdf.desktop
 export STARTUPWMCLASS=DiffPDF
-export USE_HOST_DRIVERS_EXPERIMENTAL=1
+export USE_HOST_DRIVERS=1
 
 # on archlinux qt5-wayland also adds the server side plugins
 # remove them so that they do not get deployed
